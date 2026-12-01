@@ -47,7 +47,7 @@ export default async function AccountPage() {
       <div className="space-y-5">
         <Card>
           <h2 className="text-lg font-bold">{user.displayName}</h2>
-          <p className="text-sm text-ink-muted">{ROLE_LABEL[user.role]}</p>
+          <p className="text-sm text-ink">{ROLE_LABEL[user.role]}</p>
           <p className="mt-3 text-sm">
             O sistema não guarda o seu CPF, só um código derivado dele. Detalhes no{" "}
             <Link href="/privacidade" className="font-semibold text-brand-strong underline">
@@ -59,7 +59,7 @@ export default async function AccountPage() {
 
         <Card>
           <h2 className="text-lg font-bold">Baixar meus dados</h2>
-          <p className="mb-3 text-sm text-ink-muted">
+          <p className="mb-3 text-sm text-ink">
             Um arquivo com tudo o que está guardado sobre você: registros de entulho, confirmações, entregas e EcoCoins.
           </p>
           <a
@@ -73,7 +73,7 @@ export default async function AccountPage() {
 
         <Card>
           <h2 className="text-lg font-bold">Aparelhos conectados</h2>
-          <p className="mb-3 text-sm text-ink-muted">
+          <p className="mb-3 text-sm text-ink">
             Sessões abertas com a sua conta. Encerrar todas desconecta também este aparelho.
           </p>
           <ul className="divide-y divide-line">
@@ -84,7 +84,7 @@ export default async function AccountPage() {
                     {deviceName(session.userAgent)}
                     {session.current && <span className="ml-2 text-xs font-bold text-brand-strong">este aparelho</span>}
                   </p>
-                  <p className="text-xs text-ink-muted">Último acesso: {formatDateTime(session.lastSeenAt)}</p>
+                  <p className="text-xs text-ink">Último acesso: {formatDateTime(session.lastSeenAt)}</p>
                 </div>
               </li>
             ))}
@@ -104,7 +104,7 @@ export default async function AccountPage() {
           <p className="mb-1 text-sm">
             Nome, identificador do gov.br e código do CPF são apagados, junto com o saldo de EcoCoins.
           </p>
-          <p className="mb-3 text-sm text-ink-muted">
+          <p className="mb-3 text-sm text-ink">
             Os registros de entulho que você fez continuam, sem dono identificado: eles registram um problema em via
             pública e embasam o serviço de coleta. Esta ação não pode ser desfeita.
           </p>
